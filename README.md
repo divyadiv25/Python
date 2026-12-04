@@ -1,2 +1,2 @@
-# Python-dec2-Practice
+# Python
 Daily Python practice programs covering Strings, Lists, Tuples, Loops and Functions.
